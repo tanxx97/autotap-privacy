@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Auto Tap</title>
+<meta name="description" content="Auto Tap collects no data. No accounts, no analytics, no network permission.">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #121212; } code { background: #262626; } }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
+  .updated { color: #666; font-size: .9rem; margin-top: 0; }
+  .summary { border-left: 3px solid #1F6FEB; padding: .1rem 0 .1rem 1rem; margin: 1.75rem 0; }
+  code { background: #f2f2f2; padding: .1rem .3rem; border-radius: 3px; font-size: .875em; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .4rem 0; }
+  footer { margin-top: 3rem; font-size: .875rem; color: #666; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — Auto Tap</h1>
+<p class="updated">Last updated: 1 August 2026</p>
+
+<div class="summary">
+  <p>Auto Tap does not collect, store, or transmit any personal information. It has no
+  account system, no analytics, and no network permission — the app is technically
+  incapable of sending data anywhere.</p>
+</div>
+
+<h2>What the app does</h2>
+<p>Auto Tap repeatedly taps a single point on your screen that you choose, at an interval
+you set. It is a utility for replacing repetitive tapping.</p>
+
+<h2>Permissions, and why they are needed</h2>
+
+<p><strong>Accessibility service.</strong> Android only permits an app to deliver taps to
+other apps through the accessibility service. Auto Tap requests permission to perform
+gestures and nothing else. It does <strong>not</strong> request permission to retrieve
+window content, which means the app is structurally incapable of reading what is on your
+screen or which apps you use. The service declares <code>canPerformGestures</code> and
+subscribes to no accessibility events.</p>
+
+<p><strong>Display over other apps.</strong> Draws the crosshair and the start/stop control
+on top of whatever you are using, so you can position the tap point without leaving the
+app.</p>
+
+<p><strong>Notifications.</strong> Shows an ongoing notification while tapping is active,
+giving you a reliable way to stop it even if the on-screen control is hidden.</p>
+
+<p><strong>Foreground service.</strong> Keeps the tap timer and the on-screen controls
+alive while you are in another app.</p>
+
+<h2>Data collection</h2>
+<p>None. Specifically:</p>
+<ul>
+  <li>No personal or device information is collected.</li>
+  <li>No usage or analytics data is collected.</li>
+  <li>No crash reports are collected.</li>
+  <li>Nothing is transmitted off the device — the app does not hold the
+      <code>INTERNET</code> permission.</li>
+  <li>Your settings (interval, jitter, stop condition, schedule) exist only in memory for
+      the duration of a run and are not persisted or shared.</li>
+  <li>The app stores exactly one thing on your device: a flag recording that you have seen
+      the introductory walkthrough, so it is not shown every time you open the app. It
+      contains no personal information and is removed when you uninstall.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Auto Tap is a general-purpose utility, is not directed at children, and collects no
+data from anyone.</p>
+
+<h2>Third parties</h2>
+<p>Auto Tap contains no third-party SDKs, advertising libraries, or analytics services.</p>
+
+<h2>Changes</h2>
+<p>Any change to this policy will be published at this URL with an updated date. Because
+the app collects nothing, material changes would only follow a change in the app's
+functionality.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:tanxiangxin1997@gmail.com">tanxiangxin1997@gmail.com</a></p>
+
+<footer>Auto Tap — <code>com.autotap</code></footer>
+
+</body>
+</html>
