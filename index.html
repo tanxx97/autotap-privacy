@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Auto Tap</title>
-<meta name="description" content="Auto Tap collects no data. No accounts, no analytics, no network permission.">
+<meta name="description" content="Auto Tap has no accounts and no analytics. Its settings screen shows Google AdMob advertising; what AdMob collects, and how to limit it, is described here.">
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -26,17 +26,19 @@
 <body>
 
 <h1>Privacy Policy — Auto Tap</h1>
-<p class="updated">Last updated: 1 August 2026</p>
+<p class="updated">Last updated: 2 August 2026</p>
 
 <div class="summary">
-  <p>Auto Tap does not collect, store, or transmit any personal information. It has no
-  account system, no analytics, and no network permission — the app is technically
-  incapable of sending data anywhere.</p>
+  <p>Auto Tap has no account system and no analytics, and its tapping features work
+  entirely on your device. It does show advertising, supplied by Google AdMob, on the
+  settings screen. AdMob is a third party and collects information for advertising
+  purposes — what it collects, and how to limit it, is described below.</p>
 </div>
 
 <h2>What the app does</h2>
-<p>Auto Tap repeatedly taps a single point on your screen that you choose, at an interval
-you set. It is a utility for replacing repetitive tapping.</p>
+<p>Auto Tap repeatedly taps one or more points on your screen that you choose, at an
+interval you set, optionally with a short wait before each. It is a utility for replacing
+repetitive tapping.</p>
 
 <h2>Permissions, and why they are needed</h2>
 
@@ -47,9 +49,9 @@ window content, which means the app is structurally incapable of reading what is
 screen or which apps you use. The service declares <code>canPerformGestures</code> and
 subscribes to no accessibility events.</p>
 
-<p><strong>Display over other apps.</strong> Draws the crosshair and the start/stop control
-on top of whatever you are using, so you can position the tap point without leaving the
-app.</p>
+<p><strong>Display over other apps.</strong> Draws the crosshairs and the start/stop
+control on top of whatever you are using, so you can position the tap points without
+leaving the app.</p>
 
 <p><strong>Notifications.</strong> Shows an ongoing notification while tapping is active,
 giving you a reliable way to stop it even if the on-screen control is hidden.</p>
@@ -58,36 +60,50 @@ giving you a reliable way to stop it even if the on-screen control is hidden.</p
 alive while you are in another app.</p>
 
 <h2>Data collection</h2>
-<p>None. Specifically:</p>
+<p>Auto Tap collects nothing. Its advertising partner does. Specifically:</p>
 <ul>
-  <li>No personal or device information is collected.</li>
-  <li>No usage or analytics data is collected.</li>
-  <li>No crash reports are collected.</li>
-  <li>Nothing is transmitted off the device — the app does not hold the
-      <code>INTERNET</code> permission.</li>
-  <li>Your settings (interval, jitter, stop condition, schedule) exist only in memory for
-      the duration of a run and are not persisted or shared.</li>
-  <li>The app stores exactly one thing on your device: a flag recording that you have seen
-      the introductory walkthrough, so it is not shown every time you open the app. It
-      contains no personal information and is removed when you uninstall.</li>
+  <li>No crash reports are collected, by us or by anyone.</li>
+  <li><strong>Auto Tap itself collects nothing and transmits nothing.</strong> No usage
+      data, no information about which apps you use, no tap positions, nothing.</li>
+  <li><strong>Advertising is the one exception, and it is not run by us.</strong> The
+      settings screen shows a banner served by Google AdMob. To choose an ad, AdMob
+      receives information from your device including your Android advertising ID,
+      approximate location derived from your IP address, device model and similar
+      technical data. This happens only while the settings screen is open. It never
+      happens while tapping, and never in the on-screen controls that float over other
+      apps.</li>
+  <li>Google's handling of that information is governed by their own policy:
+      <a href="https://policies.google.com/technologies/partner-sites">Google's partner
+      sites policy</a>.</li>
+  <li><strong>You can reset or delete your advertising ID at any time</strong> in
+      Settings → Privacy → Ads on your device. Deleting it stops AdMob receiving it.</li>
+  <li>The app stores your settings on this device so you do not have to re-enter them
+      every time: the tap positions and their timings, a flag recording that you have seen
+      the introductory walkthrough, and four numbers describing how this screen reports tap
+      coordinates. None of it is personal information, none of it leaves the device, and
+      all of it is removed when you uninstall.</li>
 </ul>
 
 <h2>Children</h2>
-<p>Auto Tap is a general-purpose utility, is not directed at children, and collects no
-data from anyone.</p>
+<p>Auto Tap is a general-purpose utility and is not directed at children. Auto Tap itself
+collects nothing from anyone. The advertising described above is served by Google AdMob
+under its own policies; if you are concerned about advertising, you can reset or delete
+your device's advertising ID as described above.</p>
 
 <h2>Third parties</h2>
-<p>Auto Tap contains no third-party SDKs, advertising libraries, or analytics services.</p>
+<p>Auto Tap contains exactly one third-party component: the Google Mobile Ads SDK, used
+for the banner on the settings screen. There are no analytics services and no
+crash-reporting services.</p>
 
 <h2>Changes</h2>
-<p>Any change to this policy will be published at this URL with an updated date. Because
-the app collects nothing, material changes would only follow a change in the app's
-functionality.</p>
+<p>Any change to this policy will be published at this URL with an updated date. The most
+likely reason for a change is a change to the app's advertising, since that is the only
+part of Auto Tap that involves anyone else.</p>
 
 <h2>Contact</h2>
 <p><a href="mailto:tanxiangxin1997@gmail.com">tanxiangxin1997@gmail.com</a></p>
 
-<footer>Auto Tap — <code>com.autotap</code></footer>
+<footer>Auto Tap — <code>com.txx.autotap</code></footer>
 
 </body>
 </html>
